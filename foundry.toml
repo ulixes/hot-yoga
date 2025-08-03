@@ -1,0 +1,18 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+solc = "0.8.30"
+
+[soldeer]
+# The Soldeer config
+remappings_generate = true
+remappings_prefix = "@"
+remappings_location = "config"
+
+# Soldeer dependencies
+[soldeer.dependencies]
+"@openzeppelin-contracts" = "5.0.1"
+"forge-std" = "1.9.4"
+vlayer = "1.4.0-nightly-20250801-c558a6a086d0c39b765db4a10765efc7f680061c"
+risc0-ethereum = "2.2.2"
